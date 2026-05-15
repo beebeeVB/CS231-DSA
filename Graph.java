@@ -1,6 +1,7 @@
 /*
  * Bhuwan Bhandari 
  * This defines the graph that is used to play the game
+ * also includes all the graph and the structure that setts up the game so we can play it in real life
  * Voronoi Game
  * 
  */
